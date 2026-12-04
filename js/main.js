@@ -111,8 +111,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const typedEl = document.querySelector('.typed-text');
     if (typedEl) {
         const phrases = [
+            'Neuroimaging',
             '3D Shape Analysis',
-            'Geometric Deep Learning'
+            'Machine Learning',
+            'Computer Vision'
         ];
         let phraseIndex = 0;
         let charIndex = 0;
